@@ -1,0 +1,71 @@
+{
+  "name": "Deck — Apr 23, 2026",
+  "source": "manual",
+  "topic": "General",
+  "created_at": "2026-04-23T20:49:07.914464",
+  "cards": [
+    {
+      "id": 1,
+      "question": "What is the key insight discussed?",
+      "answer": "Cyber Forensic and Investigation involves the identification, collection, preservation, analysis, and presentation of digital evidence in a legally acceptable manner. Forensic investigators rely on sp",
+      "type": "qa",
+      "difficulty": "Medium"
+    },
+    {
+      "id": 2,
+      "question": "What is a key idea about CYBER FORENSIC AND INVESTIGATION Laboratory?",
+      "answer": "CYBER FORENSIC AND INVESTIGATION Laboratory Journal N-PECCS604P Session: 2025-26 Name of Student: ___________________________ USN No: ___________________________ Section: _________",
+      "type": "qa",
+      "difficulty": "Medium"
+    },
+    {
+      "id": 3,
+      "question": "What is a key idea about JAIN INSTITUTE OF TECHNOLOGY, MANAGEMENT?",
+      "answer": "JAIN INSTITUTE OF TECHNOLOGY, MANAGEMENT  RESEARCH, NAGPUR  वदय धनम सवरवधन परधनम  1 Index of Practicals Sr.",
+      "type": "qa",
+      "difficulty": "Medium"
+    },
+    {
+      "id": 4,
+      "question": "What is a key idea about No.Aim of Practical Sign 1?",
+      "answer": "No.Aim of Practical Sign 1 Study and install WinRAR, NodeJS, Python, Belkasoft Live RAM Capturer, FTK Imager, Recuva 2 Demonstrate creation of confidential files, apply Windows Sup",
+      "type": "qa",
+      "difficulty": "Medium"
+    },
+    {
+      "id": 5,
+      "question": "What is a key idea about 1 Pre-Lab AIM: To study?",
+      "answer": "1 Pre-Lab AIM: To study and install WinRAR, NodeJS, Python, Belkasoft Live RAM Capturer, FTK Imager, Recuva, and understand their basic practical use in Cyber Forensic and Investig",
+      "type": "qa",
+      "difficulty": "Medium"
+    },
+    {
+      "id": 6,
+      "question": "What is a key idea about OBJECTIVES: To study and install?",
+      "answer": "OBJECTIVES: To study and install essential forensic and supporting software tools used in cyber forensic investigations.",
+      "type": "qa",
+      "difficulty": "Medium"
+    },
+    {
+      "id": 7,
+      "question": "What is a key idea about To understand the basic practical?",
+      "answer": "To understand the basic practical usage of these tools for evidence acquisition, analysis, data recovery, and automation in cyber-crime investigation.",
+      "type": "qa",
+      "difficulty": "Medium"
+    },
+    {
+      "id": 8,
+      "question": "What is a key idea about THEORY: Cyber Forensic and Investigation?",
+      "answer": "THEORY: Cyber Forensic and Investigation involves the identification, collection, preservation, analysis, and presentation of digital evidence in a legally acceptable manner.",
+      "type": "qa",
+      "difficulty": "Medium"
+    }
+  ],
+  "stats": {
+    "total": 8,
+    "reviewed": 0,
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+  }
+}

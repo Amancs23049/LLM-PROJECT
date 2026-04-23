@@ -1,0 +1,13 @@
+streamlit>=1.32.0
+transformers>=4.40.0
+torch
+PyPDF2
+python-docx
+python-dotenv
+plotly
+pandas
+requests
+beautifulsoup4
+genanki
+fpdf2
+sentencepiece
